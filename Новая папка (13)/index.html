@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Библиотеки Python — Мой сайт</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        .header {
+            background: #2c3e50;
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+        }
+        nav {
+            background: #34495e;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            color: #2c3e50;
+        }
+        p {
+            line-height: 1.6;
+            color: #555;
+        }
+        .library-list {
+            list-style-type: none;
+            padding: 0;
+        }
+        .library-item {
+            background: #ecf0f1;
+            margin-bottom: 10px;
+            padding: 15px;
+            border-radius: 4px;
+        }
+        .library-name {
+            font-weight: bold;
+            color: #3498db;
+            font-size: 1.2em;
+        }
+        .install-command {
+            background: #f8f9fa;
+            padding: 8px 12px;
+            border-left: 4px solid #3498db;
+            margin: 8px 0;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Библиотеки Python для разработчиков</h1>
+    </div>
+
+    <nav>
+        <a href="index.html">Библиотеки Python</a>
+        <a href="about.html">О нас</a>
+        <a href="contact.html">Контакты</a>
+    </nav>
+
+    <div class="container">
+        <h1>Популярные библиотеки Python</h1>
+        <p>Вот список полезных библиотек Python, которые могут понадобиться разработчикам. Для установки используйте команду <code>pip install</code>.</p>
+
+        <ul class="library-list">
+            <li class="library-item">
+                <div class="library-name">NumPy</div>
+                <p>Фундаментальная библиотека для научных вычислений. Предоставляет поддержку многомерных массивов и матриц, а также функции для работы с ними.</p>
+                <div class="install-command">pip install numpy</div>
+            </li>
+            <li class="library-item">
+                <div class="library-name">Pandas</div>
+                <p>Библиотека для анализа данных. Предоставляет структуры данных и инструменты для работы с табличными данными, временными рядами и т. д.</p>
+                <div class="install-command">pip install pandas</div>
+            </li>
+            <li class="library-item">
+                <div class="library-name">Matplotlib</div>
+                <p>Основная библиотека для построения графиков и визуализации данных в Python.</p>
+                <div class="install-command">pip install matplotlib</div>
+            </li>
+            <li class="library-item">
+                <div class="library-name">Requests</div>
+                <p>Простая и элегантная библиотека для выполнения HTTP‑запросов.</p>
+                <div class="install-command">pip install requests</div>
+            </li>
+            <li class="library-item">
+                <div class="library-name">Flask</div>
+                <p>Лёгкий веб‑фреймворк для создания веб‑приложений на Python.</p>
+                <div class="install-command">pip install flask</div>
+            </li>
+            <li class="library-item">
+                <div class="library-name">Django</div>
+                <p>Мощный веб‑фреймворк с множеством встроенных функций для быстрой разработки веб‑приложений.</p>
+                <div class="install-command">pip install django</div>
+            </li>
+            <li class="library-item">
+                <div class="library-name">Scikit‑learn</div>
+                <p>Библиотека машинного обучения с инструментами для классификации, регрессии, кластеризации и т. д.</p>
+                <div class="install-command">pip install scikit-learn</div>
+            </li>
+            <li class="library-item">
+                <div class="library-name">TensorFlow</div>
+                <p>Открытая библиотека Google для машинного и глубокого обучения.</p>
+                <div class="install-command">pip install tensorflow</div>
+            </li>
+            <li class="library-item">
+                <div class="library-name">Pillow</div>
+                <p>Библиотека для работы с изображениями (обработка, редактирование, конвертация форматов).</p>
+                <div class="install-command">pip install Pillow</div>
+            </li>
+            <li class="library-item">
+                <div class="library-name">BeautifulSoup</div>
+                <p>Инструмент для парсинга HTML и XML документов — идеально подходит для веб‑скрапинга.</p>
+                <div class="install-command">pip install beautifulsoup4</div>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
+
